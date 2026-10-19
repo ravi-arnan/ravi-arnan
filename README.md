@@ -4,8 +4,8 @@
 
 # Ravi Arnan Irianto
 
-**Security Automation • Linux Infrastructure • Web & Data**
-*Actively contributing to open source*
+**Nixpkgs Package Maintainer • Upstream Systems & Cloud-Native • Security Automation**
+*Maintaining packages in NixOS/nixpkgs, contributing upstream to htop, Prometheus, and Kubernetes*
 *Teknologi Informasi '23 @ Universitas Udayana, Bali*
 
 <br />
@@ -22,13 +22,12 @@
 
 ### About Me
 
-- **Open source, upstream:** I send patches to projects I actually use, with merged contributions to multiple open source projects. A good share of my PRs are security hardening: tightening CSP and CORS, enforcing RBAC, adding login lockout, and remediating OWASP ZAP and Semgrep findings.
-- **Security automation:** My thesis project is an open-source SOAR pipeline — Wazuh as the SIEM, n8n for orchestration, and a local Ollama model for triage, with analyst approval over Telegram before any active response fires.
-- **Linux, on real hardware:** I turned an old laptop into a bare-metal Rocky Linux 9 server and run it as a live sysadmin lab against the RHCSA EX200 domains — LVM, firewalld, SELinux, SSH hardening, rootless Podman.
-- **IT audit coursework:** Assessed bWAPP end to end and mapped the findings to OWASP Top 10 2021, with a written audit report as the deliverable.
-- **Web & 3D:** Building interfaces with React, Astro, SvelteKit, and Three.js — from scroll-driven WebGL microsites to small tools people actually use.
-- **Data & ML:** Most of my notebooks live here — information retrieval (TF-IDF vs VSM), a RAG system over Indonesian legal and tax PDFs, and sentiment analysis coursework.
-- **Daily driver:** NixOS, with Tailscale tying my machines and lab servers together.
+- **Nixpkgs maintainer & upstream systems:** Official package maintainer in `NixOS/nixpkgs` (`psitop`, `pkgtop`). Upstream contributor across core Linux and cloud-native systems with merged PRs in `htop` (C, Linux procfs/meters), `prometheus-community/systemd_exporter` (Go), `kubernetes/minikube` (Go), `Alexays/Waybar` (C++), and `xdg-desktop-portal`.
+- **Security automation:** Open-source SOAR pipeline thesis project (Wazuh SIEM + n8n orchestration + local Ollama triage + human-in-the-loop approval over Telegram).
+- **Google Cloud Arcade Facilitator 2026:** Facilitator for the Google Cloud Arcade 2026 program in Indonesia, building and maintaining [arcadehub.web.id](https://arcadehub.web.id) (a React/Vite PWA companion and point tracker for participants).
+- **Agentic systems & tooling:** Author of `agent-harness`, a unified cross-harness execution kit with shared atomic lease task boards coordinating Antigravity CLI (`agy`), OpenCode, and Command Code.
+- **Linux on bare metal:** Bare-metal Rocky Linux 9 server mapped to RHCSA EX200 domains (LVM, firewalld, SELinux, rootless Podman).
+- **Daily driver:** NixOS with Tailscale connecting development machines and lab infrastructure.
 
 ---
 
@@ -37,10 +36,10 @@
 ```bash
 $ cat focus_areas.json
 {
+  "systems_and_oss":     ["Nixpkgs Maintainer", "htop Upstream", "C", "Go", "Linux Procfs"],
   "security_operations": ["SOAR Pipelines", "Wazuh SIEM", "Threat Intel Enrichment", "Active Response"],
-  "linux_infra":         ["Rocky Linux", "LVM", "SELinux", "firewalld", "Podman", "Tailscale"],
-  "it_audit":            ["OWASP Top 10 2021", "Web App Assessment", "Audit Reporting"],
-  "web_and_data":        ["React", "Astro", "SvelteKit", "Three.js", "Jupyter", "RAG"]
+  "cloud_and_infra":     ["NixOS", "Rocky Linux (RHCSA)", "Kubernetes", "Podman", "Tailscale"],
+  "applied_web_and_ai":  ["React", "Vite", "PWA (ArcadeHub)", "Multi-Agent Harnesses", "Local LLMs"]
 }
 ```
 
@@ -50,12 +49,12 @@ $ cat focus_areas.json
 
 | Project | What it is |
 | :-- | :-- |
+| [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) | Official package maintainer in Nixpkgs for system performance monitors (`psitop`, `pkgtop`). Upstream contributor to NixOS packaging and infrastructure. |
 | [**soar-project**](https://github.com/ravi-arnan/soar-project) | Open-source SOAR for malware and phishing: Wazuh 4.9.2 + n8n + local Ollama, multi-source threat intel (VirusTotal, Safe Browsing, URLScan), confidence-tiered response with human-in-the-loop approval. Thesis project. |
+| [**arcadehub-id**](https://github.com/ravi-arnan/arcadehub-id) | PWA and live point tracker for Google Cloud Arcade Facilitator 2026 participants in Indonesia (React + Vite). Live at [arcadehub.web.id](https://arcadehub.web.id). |
+| [**htop-dev/htop**](https://github.com/htop-dev/htop) | Upstream C contributor to htop (PR #2064 merged): Linux meters, pressure stall information (`/proc/pressure`), and memory accounting. |
+| [**agent-harness**](https://github.com/ravi-arnan/agent-harness) | Portable multi-agent orchestration harness with atomic task lease coordination across Antigravity CLI, OpenCode, and Command Code. |
 | [**linux-enterprise-lab**](https://github.com/ravi-arnan/linux-enterprise-lab) | Bare-metal Rocky Linux 9 lab mapped to the RHCSA EX200 domains, documented task by task. |
-| [**it-audit-bwapp**](https://github.com/ravi-arnan/it-audit-bwapp) | Web application penetration test of bWAPP mapped to OWASP Top 10 2021, delivered as an IT audit report. |
-| [**apex-stradale**](https://github.com/ravi-arnan/apex-stradale) | Scroll-driven WebGL concept car microsite, built with Three.js and Vite. |
-| [**stki-rag**](https://github.com/ravi-arnan/stki-rag) | Retrieval-augmented QA over Indonesian legal and tax documents. |
-| [**myheic**](https://github.com/ravi-arnan/myheic) | Free, offline HEIC to JPG converter for Windows. |
 
 ---
 
@@ -64,7 +63,7 @@ $ cat focus_areas.json
 #### Languages & Frameworks
 <div align="center">
   <a href="https://github.com/tandpfun/skill-icons">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,astro,svelte,threejs,vite,tailwind,nodejs,docker,linux&theme=dark" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=go,c,rust,nix,kubernetes,linux,docker,ts,js,python,react,nextjs,vite,tailwind&theme=dark" alt="My Skills" />
   </a>
 </div>
 
@@ -73,10 +72,11 @@ $ cat focus_areas.json
 
 ![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white)
 ![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=flat-square&logo=rockylinux&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-00aae7?style=flat-square&logo=wazuh&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-1a1b27?style=flat-square&logo=ollama&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-3772FF?style=flat-square&logo=owasp&logoColor=white)
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 
