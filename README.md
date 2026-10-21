@@ -15,6 +15,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-ravi__arnan-bb9af7?style=flat-square&logo=instagram&logoColor=white&labelColor=1a1b27)](https://instagram.com/ravi_arnan)
 [![Email](https://img.shields.io/badge/Email-ravi@raviarnan.dev-bb9af7?style=flat-square&logo=maildotru&logoColor=white&labelColor=1a1b27)](mailto:ravi@raviarnan.dev)
 [![Profile Views](https://komarev.com/ghpvc/?username=ravi-arnan&style=flat-square&color=7aa2f7&label=Profile+views)](https://github.com/ravi-arnan)
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ravi-arnan/badge.svg)](https://hub.xerj.org/contributors/ravi-arnan)
 
 </div>
 
