@@ -15,6 +15,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-ravi__arnan-bb9af7?style=flat-square&logo=instagram&logoColor=white&labelColor=1a1b27)](https://instagram.com/ravi_arnan)
 [![Email](https://img.shields.io/badge/Email-ravi@raviarnan.dev-bb9af7?style=flat-square&logo=maildotru&logoColor=white&labelColor=1a1b27)](mailto:ravi@raviarnan.dev)
 [![Profile Views](https://komarev.com/ghpvc/?username=ravi-arnan&style=flat-square&color=7aa2f7&label=Profile+views)](https://github.com/ravi-arnan)
+<br />
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ravi-arnan/badge.svg)](https://hub.xerj.org/contributors/ravi-arnan)
 
 </div>
@@ -52,7 +53,7 @@ $ cat focus_areas.json
 | :-- | :-- |
 | [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) | Official package maintainer in Nixpkgs for system performance monitors (`psitop`, `pkgtop`). Upstream contributor to NixOS packaging and infrastructure. |
 | [**soar-project**](https://github.com/ravi-arnan/soar-project) | Open-source SOAR for malware and phishing: Wazuh 4.9.2 + n8n + local Ollama, multi-source threat intel (VirusTotal, Safe Browsing, URLScan), confidence-tiered response with human-in-the-loop approval. Thesis project. |
-| [**arcadehub-id**](https://github.com/ravi-arnan/arcadehub-id) | PWA and live point tracker for Google Cloud Arcade Facilitator 2026 participants in Indonesia (React + Vite). Live at [arcadehub.web.id](https://arcadehub.web.id). |
+| [**arcadehub-id**](https://github.com/ravi-arnan/arcadehub-id) | PWA and live point tracker for Google Cloud Arcade Facilitator 2026 participants in Indonesia (React + Vite). Indexed in [XERJ Corpus Hub](https://hub.xerj.org/contributors/ravi-arnan) as a reference implementation. Live at [arcadehub.web.id](https://arcadehub.web.id). |
 | [**htop-dev/htop**](https://github.com/htop-dev/htop) | Upstream C contributor to htop (PR #2064 merged): Linux meters, pressure stall information (`/proc/pressure`), and memory accounting. |
 | [**agent-harness**](https://github.com/ravi-arnan/agent-harness) | Portable multi-agent orchestration harness with atomic task lease coordination across Antigravity CLI, OpenCode, and Command Code. |
 | [**linux-enterprise-lab**](https://github.com/ravi-arnan/linux-enterprise-lab) | Bare-metal Rocky Linux 9 lab mapped to the RHCSA EX200 domains, documented task by task. |
