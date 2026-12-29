@@ -61,8 +61,6 @@ Also here: [agent-harness](https://github.com/ravi-arnan/agent-harness), portabl
 - **Observability:** [systemd_exporter](https://github.com/prometheus-community/systemd_exporter/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [pro-bing](https://github.com/prometheus-community/pro-bing/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [parca-agent](https://github.com/parca-dev/parca-agent/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan)
 - **Runtimes, tools and apps:** [node](https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [gpui](https://github.com/zed-industries/gpui/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [xerj](https://github.com/xerj-org/xerj/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [himalaya](https://github.com/pimalaya/himalaya/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [fluxcast](https://github.com/IlyaP358/fluxcast/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [get-md](https://github.com/Nano-Collective/get-md/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [scryer](https://github.com/scryer-media/scryer/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [shimmie2](https://github.com/shish/shimmie2/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan)
 
-<a href="https://hub.xerj.org/contributors/ravi-arnan"><img alt="XERJ Corpus Hub contributor" src="https://hub.xerj.org/contributors/ravi-arnan/badge.svg" /></a>
-
 ## Now
 
 - Information Technology at Universitas Udayana, class of 2023. str8 started as my thesis project
