@@ -1,128 +1,70 @@
-<div align="center">
+<a href="https://raviarnan.dev"><img src="./image/banner.svg" width="100%" alt="Ravi Arnan Irianto. Nixpkgs Maintainer. Fullstack and AI Systems Engineer. Specialized in agentic workflows, LLM and RAG systems, and Linux infrastructure." /></a>
 
-<img src="./image/ascii-animation.gif" width="200" alt="ASCII animation" />
+<p>
+<a href="https://raviarnan.dev"><img height="28" alt="raviarnan.dev" src="https://img.shields.io/badge/raviarnan.dev-0560be?style=flat-square&logo=astro&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/raviarnan"><img height="28" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0560be?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMS4xNDZDMCAuNTEzLjUyNiAwIDEuMTc1IDBoMTMuNjVDMTUuNDc0IDAgMTYgLjUxMyAxNiAxLjE0NnYxMy43MDhjMCAuNjMzLS41MjYgMS4xNDYtMS4xNzUgMS4xNDZIMS4xNzVDLjUyNiAxNiAwIDE1LjQ4NyAwIDE0Ljg1NHptNC45NDMgMTIuMjQ4VjYuMTY5SDIuNTQydjcuMjI1em0tMS4yLTguMjEyYy44MzcgMCAxLjM1OC0uNTU0IDEuMzU4LTEuMjQ4LS4wMTUtLjcwOS0uNTItMS4yNDgtMS4zNDItMS4yNDhTMi40IDMuMjI2IDIuNCAzLjkzNGMwIC42OTQuNTIxIDEuMjQ4IDEuMzI3IDEuMjQ4em00LjkwOCA4LjIxMlY5LjM1OWMwLS4yMTYuMDE2LS40MzIuMDgtLjU4Ni4xNzMtLjQzMS41NjgtLjg3OCAxLjIzMi0uODc4Ljg2OSAwIDEuMjE2LjY2MiAxLjIxNiAxLjYzNHYzLjg2NWgyLjQwMVY5LjI1YzAtMi4yMi0xLjE4NC0zLjI1Mi0yLjc2NC0zLjI1Mi0xLjI3NCAwLTEuODQ1LjctMi4xNjUgMS4xOTN2LjAyNWgtLjAxNmwuMDE2LS4wMjVWNi4xNjloLTIuNGMuMDMuNjc4IDAgNy4yMjUgMCA3LjIyNXoiLz48L3N2Zz4%3D&logoColor=white" /></a>
+<a href="https://www.instagram.com/ravi.arnan"><img height="28" alt="ravi.arnan" src="https://img.shields.io/badge/ravi.arnan-0560be?style=flat-square&logo=instagram&logoColor=white" /></a>
+<a href="mailto:ravi@raviarnan.dev"><img height="28" alt="ravi@raviarnan.dev" src="https://img.shields.io/badge/ravi@raviarnan.dev-0560be?style=flat-square&logo=maildotru&logoColor=white" /></a>
+</p>
 
-# Ravi Arnan Irianto
+I'm Ravi, a fullstack and AI systems engineer in Bali. I'm building [str8](https://github.com/str8sec/str8), open-source threat response in Rust, and I maintain [`psitop`](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/ps/psitop/package.nix) and [`pkgtop`](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/pk/pkgtop/package.nix) in Nixpkgs. I started in security, and it still shapes how I design auth and permissions.
 
-**Nixpkgs Package Maintainer • Upstream Systems & Cloud-Native • Security Automation**
-*Maintaining packages in NixOS/nixpkgs, contributing upstream to htop, Prometheus, and Kubernetes*
-*Teknologi Informasi '23 @ Universitas Udayana, Bali*
+## Work
 
-<br />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-raviarnan.dev-7aa2f7?style=flat-square&logo=googlechrome&logoColor=white&labelColor=1a1b27)](https://raviarnan.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ravi%20Arnan-7aa2f7?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1b27)](https://www.linkedin.com/in/raviarnan)
-[![Instagram](https://img.shields.io/badge/Instagram-ravi__arnan-bb9af7?style=flat-square&logo=instagram&logoColor=white&labelColor=1a1b27)](https://instagram.com/ravi_arnan)
-[![Email](https://img.shields.io/badge/Email-ravi@raviarnan.dev-bb9af7?style=flat-square&logo=maildotru&logoColor=white&labelColor=1a1b27)](mailto:ravi@raviarnan.dev)
-[![Profile Views](https://komarev.com/ghpvc/?username=ravi-arnan&style=flat-square&color=7aa2f7&label=Profile+views)](https://github.com/ravi-arnan)
-<br />
-[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ravi-arnan/badge.svg)](https://hub.xerj.org/contributors/ravi-arnan)
-
-</div>
-
----
-
-### About Me
-
-- **Nixpkgs maintainer & upstream systems:** Official package maintainer in `NixOS/nixpkgs` (`psitop`, `pkgtop`). Upstream contributor across core Linux and cloud-native systems with merged PRs in `htop` (C, Linux procfs/meters), `prometheus-community/systemd_exporter` (Go), `kubernetes/minikube` (Go), `Alexays/Waybar` (C++), and `xdg-desktop-portal`.
-- **Security automation:** Open-source SOAR pipeline thesis project (Wazuh SIEM + n8n orchestration + local Ollama triage + human-in-the-loop approval over Telegram).
-- **Google Cloud Arcade Facilitator 2026:** Facilitator for the Google Cloud Arcade 2026 program in Indonesia, building and maintaining [arcadehub.web.id](https://arcadehub.web.id) (a React/Vite PWA companion and point tracker for participants).
-- **Agentic systems & tooling:** Author of `agent-harness`, a unified cross-harness execution kit with shared atomic lease task boards coordinating Antigravity CLI (`agy`), OpenCode, and Command Code.
-- **Linux on bare metal:** Bare-metal Rocky Linux 9 server mapped to RHCSA EX200 domains (LVM, firewalld, SELinux, rootless Podman).
-- **Daily driver:** NixOS with Tailscale connecting development machines and lab infrastructure.
-
----
-
-### Focus Areas
-
-```bash
-$ cat focus_areas.json
-{
-  "systems_and_oss":     ["Nixpkgs Maintainer", "htop Upstream", "C", "Go", "Linux Procfs"],
-  "security_operations": ["SOAR Pipelines", "Wazuh SIEM", "Threat Intel Enrichment", "Active Response"],
-  "cloud_and_infra":     ["NixOS", "Rocky Linux (RHCSA)", "Kubernetes", "Podman", "Tailscale"],
-  "applied_web_and_ai":  ["React", "Vite", "PWA (ArcadeHub)", "Multi-Agent Harnesses", "Local LLMs"]
-}
-```
-
----
-
-### Selected Work
-
-| Project | What it is |
-| :-- | :-- |
-| [**NixOS/nixpkgs**](https://github.com/NixOS/nixpkgs) | Official package maintainer in Nixpkgs for system performance monitors (`psitop`, `pkgtop`). Upstream contributor to NixOS packaging and infrastructure. |
-| [**soar-project**](https://github.com/ravi-arnan/soar-project) | Open-source SOAR for malware and phishing: Wazuh 4.9.2 + n8n + local Ollama, multi-source threat intel (VirusTotal, Safe Browsing, URLScan), confidence-tiered response with human-in-the-loop approval. Thesis project. |
-| [**arcadehub-id**](https://github.com/ravi-arnan/arcadehub-id) | PWA and live point tracker for Google Cloud Arcade Facilitator 2026 participants in Indonesia (React + Vite). Indexed in [XERJ Corpus Hub](https://hub.xerj.org/contributors/ravi-arnan) as a reference implementation. Live at [arcadehub.web.id](https://arcadehub.web.id). |
-| [**htop-dev/htop**](https://github.com/htop-dev/htop) | Upstream C contributor to htop (PR #2064 merged): Linux meters, pressure stall information (`/proc/pressure`), and memory accounting. |
-| [**agent-harness**](https://github.com/ravi-arnan/agent-harness) | Portable multi-agent orchestration harness with atomic task lease coordination across Antigravity CLI, OpenCode, and Command Code. |
-| [**linux-enterprise-lab**](https://github.com/ravi-arnan/linux-enterprise-lab) | Bare-metal Rocky Linux 9 lab mapped to the RHCSA EX200 domains, documented task by task. |
-
----
-
-### Tech Stack
-
-#### Languages & Frameworks
-<div align="center">
-  <a href="https://github.com/tandpfun/skill-icons">
-    <img src="https://skillicons.dev/icons?i=go,c,rust,nix,kubernetes,linux,docker,ts,js,python,react,nextjs,vite,tailwind&theme=dark" alt="My Skills" />
-  </a>
-</div>
-
-#### Security & Infrastructure
-<div align="center">
-
-![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white)
-![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=flat-square&logo=rockylinux&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-00aae7?style=flat-square&logo=wazuh&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-1a1b27?style=flat-square&logo=ollama&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
-
-</div>
-
----
-
-### GitHub Stats
-
-<details>
-<summary>View GitHub stats, top languages, streak, and activity</summary>
-<br />
-
-<div align="center">
-
-<table cellspacing="0" cellpadding="5">
+<table>
   <tr>
-    <td align="center">
-      <img width="390" alt="GitHub stats" src="https://readme-stats-brown-six.vercel.app/api?username=ravi-arnan&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=00000000&icon_color=bb9af7&title_color=7aa2f7&text_color=a9b1d6&card_width=390" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/str8sec/str8"><img src="./image/covers/str8.webp" width="100%" alt="str8 cover" /></a>
+      <br /><b><a href="https://github.com/str8sec/str8">str8</a></b>
+      <br />Open-source threat response in Rust
     </td>
-    <td align="center">
-      <img width="390" alt="Top languages" src="https://readme-stats-brown-six.vercel.app/api/top-langs/?username=ravi-arnan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=7aa2f7&text_color=a9b1d6&card_width=390" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/ravi-arnan/arcadehub-id"><img src="./image/covers/arcadehub.webp" width="100%" alt="ArcadeHub cover" /></a>
+      <br /><b><a href="https://github.com/ravi-arnan/arcadehub-id">ArcadeHub</a></b>
+      <br />Google Cloud Arcade point tracker
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ravi-arnan/stki-rag"><img src="./image/covers/tax-law-rag.webp" width="100%" alt="Tax Law RAG cover" /></a>
+      <br /><b><a href="https://github.com/ravi-arnan/stki-rag">Tax Law RAG</a></b>
+      <br />Answers from Indonesian tax law
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <img width="800" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=ravi-arnan&theme=tokyonight&hide_border=true&background=00000000&ring=bb9af7&fire=7aa2f7&currStreakLabel=7aa2f7&card_width=800&v=2" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/ravi-arnan/TempaCapstoneProject"><img src="./image/covers/asahlagi.webp" width="100%" alt="Asahlagi cover" /></a>
+      <br /><b><a href="https://github.com/ravi-arnan/TempaCapstoneProject">Asahlagi</a></b>
+      <br />Study material into quizzes
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img width="800" alt="Contribution activity graph" src="https://readme-activity-mauve.vercel.app/graph?username=ravi-arnan&theme=tokyo-night&hide_border=true&bg_color=00000000&color=7aa2f7&line=bb9af7&point=ffffff&area=true&area_color=bb9af7" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/ravi-arnan/myKalender"><img src="./image/covers/mykalender.webp" width="100%" alt="myKalender cover" /></a>
+      <br /><b><a href="https://github.com/ravi-arnan/myKalender">myKalender</a></b>
+      <br />Alarms that really ring
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ravi-arnan/apex-stradale"><img src="./image/covers/apex-stradale.webp" width="100%" alt="Apex Stradale cover" /></a>
+      <br /><b><a href="https://github.com/ravi-arnan/apex-stradale">Apex Stradale</a></b>
+      <br />Scroll-driven 3D car
     </td>
   </tr>
 </table>
 
-</div>
+ArcadeHub tracked 726 participants in the 2026 season, and Asahlagi won Best Capstone Project on the Dicoding AI learning path.
 
-</details>
+Also here: [agent-harness](https://github.com/ravi-arnan/agent-harness), portable agent behaviour for opencode, Antigravity CLI and Claude Code, and [linux-enterprise-lab](https://github.com/ravi-arnan/linux-enterprise-lab), RHCSA practice on bare-metal Rocky Linux 9.
 
----
+## Upstream
 
-<div align="center">
+40 pull requests merged into 26 projects I don't own. Each link opens the merged ones.
 
-<sub>Secure by default. Curious by nature.</sub>
+- **Linux and desktop:** [nixpkgs](https://github.com/NixOS/nixpkgs/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [htop](https://github.com/htop-dev/htop/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [util-linux](https://github.com/util-linux/util-linux/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [xdg-desktop-portal](https://github.com/flatpak/xdg-desktop-portal/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [Waybar](https://github.com/Alexays/Waybar/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [void-packages](https://github.com/void-linux/void-packages/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [cronie](https://github.com/cronie-crond/cronie/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [disko](https://github.com/nix-community/disko/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [wf-recorder](https://github.com/ammen99/wf-recorder/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan)
+- **Containers and cloud:** [nerdctl](https://github.com/containerd/nerdctl/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [buildkit](https://github.com/moby/buildkit/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [CNI plugins](https://github.com/containernetworking/plugins/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [lima](https://github.com/lima-vm/lima/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [microvm.nix](https://github.com/microvm-nix/microvm.nix/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [floci](https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan)
+- **Observability:** [systemd_exporter](https://github.com/prometheus-community/systemd_exporter/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [pro-bing](https://github.com/prometheus-community/pro-bing/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [parca-agent](https://github.com/parca-dev/parca-agent/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan)
+- **Runtimes, tools and apps:** [node](https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [gpui](https://github.com/zed-industries/gpui/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [xerj](https://github.com/xerj-org/xerj/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [himalaya](https://github.com/pimalaya/himalaya/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [fluxcast](https://github.com/IlyaP358/fluxcast/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [get-md](https://github.com/Nano-Collective/get-md/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [scryer](https://github.com/scryer-media/scryer/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan), [shimmie2](https://github.com/shish/shimmie2/pulls?q=is%3Apr+is%3Amerged+author%3Aravi-arnan)
 
-</div>
+<a href="https://hub.xerj.org/contributors/ravi-arnan"><img alt="XERJ Corpus Hub contributor" src="https://hub.xerj.org/contributors/ravi-arnan/badge.svg" /></a>
+
+## Now
+
+- Information Technology at Universitas Udayana, class of 2023. str8 started as my thesis project
+- Google Cloud Arcade facilitator for Indonesia, 2026
+- Daily driver: NixOS
